@@ -1,0 +1,1623 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>المتجر الحديث</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/index_style.css">
+  <link rel="shortcut icon" href="imgs/favicon.png" type="image/x-icon">
+
+</head>
+<body>
+<body>
+
+<div id="toast" class="toast">تمت الإضافة إلى السلة ✅</div>
+
+<!-- باقي الصفحة -->
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container">
+      <div class="logo" title="Modren store — المتجر الحديث">
+        <div class="mark">M</div>
+        <div>
+          <div>Modren-Store</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:600">متجر الإلكترونيات والتقنية</div>
+        </div>
+      </div>
+
+      <div class="search" aria-label="شريط البحث">
+        <input type="search" placeholder="ابحث عن جوال، لابتوب، سماعات..." aria-label="بحث">
+        <button class="icon-btn">🔍</button>
+      </div>
+
+      <div class="actions">
+        <div class="cart" title="سلة التسوق">
+          <div class="badge">0</div>
+          <div style="font-weight:700"><a href="cart.html">السلة</a></div>
+        </div>
+        <button class="icon-btn" onclick="openSidebar()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+<!-- القائمة الجانبية -->
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="closeSidebar()">&times;</button>
+   
+    <h2>الموقع</h2>
+    <a href="index.html"><i class="fas fa-home"></i> الصفحة الرئيسية</a>
+    <a href="login.html"><i class="fas fa-user"></i> تسجيل الدخول </a>
+    <a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a>
+    <a href="your store with us.html"><i class="fas fa-shop"></i> منتجك معنا</a>
+    <a href="signup/about.html"><i><img src="imgs/abo2.png" class="imggus"></i> من نحن </a>
+
+    
+    <a href="signup/logout.htm"><i><img src="imgs/arrows.svg" class="imggus"></i>تسجيل الخروج</a>
+   
+</div>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-card">
+        <p class="promo">عروض الصيف — خصم حتى 25%</p>
+        <h1>اجهزة ولوازم تقنية بأفضل الأسعار</h1>
+        <p>اختَر من مجموعتنا: جوالات، لابتوبات، سماعات واكسسوارات — توصيل سريع وضمان أصلية.</p>
+
+        <div class="cta-row">
+          <a class="btn" href="index.html#bottom2">تسوّق الآن</a>
+          <a class="btn secondary" href="index.html#bottom"">عرض المنتجات</a>
+          <a class="btn secondary" href="index.html#bottom3"">عرض الاكسسوارات</a>
+        </div>
+      </div>
+
+      <aside class="hero-aside">
+        <div style="font-weight:700;font-size:15px">أفضل مبيعًا</div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <div style="flex:1">
+            <div style="font-weight:700">iPhone 15 Pro</div>
+            <div style="color:var(--muted);font-size:13px">سعر يبدأ من <span style="color:var(--accent);font-weight:800">1,199$</span></div>
+          </div>
+          <div style="width:96px;height:64px;border-radius:8px;background:#eef6ff;display:grid;place-items:center"><img src="img2/iphon15.jpg" alt="" class="imgiphon"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ===== Products ===== -->
+    <section>
+      <div class="section-title">
+        <h3 style="margin:0">المنتجات الجديدة<img src="imgs/new.gif" alt="" class="im222"></h3>
+        <a href="#" style="color:var(--muted);font-weight:700">عرض الكل →</a>
+      </div>
+
+      <div class="grid" id="products-grid"></div>
+    
+      
+    </section>
+
+<section class="products-grid" id="products-container">
+<div class="section-title"><a name="bottom"></a>
+        <h3 style="margin:0">المنتجات </h3>
+        <a href="#" style="color:var(--muted);font-weight:700">عرض الكل →</a>
+      </div><br> <hr>
+      
+  <!-- بطاقة المنتج -->
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+  <article class="card" role="listitem" aria-label="ايفون">
+    <div class="product-img">
+      <img src="img2/ايفون 15 برو ماكس.jfif">
+    </div>
+    <div class="product-title">ايفون 15 برو ماكس</div>
+    <div class="product-desc">A17 Pro مع كاميرا رئيسية 48 ميجابكسل ودعم USB‑C.br </div><br>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">1200$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'يفون 15 برو ماكس '
+
+          // صورة
+        ,'img2/ايفون 15 برو ماكس.jfif',
+
+
+        // التفاصيل كاملة 
+      '- تصميم من التيتانيوم خفيف وقوي\n- شاشة Super Retina XDR بحجم 6.7 إنش بدقة عالية\n- معدل تحديث ProMotion حتى 120Hz\n- معالج A17 Pro للأداء والألعاب\n- كاميرا رئيسية 48 ميجابكسل مع تقريب بصري حتى 5x'
+
+
+
+
+                        
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('50',
+          // اسم المنتج في السلة 
+          'ايفون 15 برو ماكس'
+
+
+          
+          // سعر المنتج في السلة
+          ,1200,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/ايفون 15 برو ماكس.jfif'
+
+          )">
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+
+
+<article class="card" role="listitem" aria-label="Samsung Galaxy S24 Ultra">
+    <div class="product-img">
+      <img src="img2/Samsung Galaxy S24 Ultra.jpg" alt="Samsung Galaxy S24 Ultra">
+    </div>
+    <div class="product-title">Samsung Galaxy S24 Ultra</div>
+    <div class="product-desc">تصميم أنيق مع شاشة 6.8 إنش AMOLED، معالج Snapdragon 8 Gen 3، وكاميرا رئيسية 200 ميجابكسل.</div>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">900$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'Samsung Galaxy S24 Ultra'
+
+          // صورة
+        ,'img2/Samsung Galaxy S24 Ultra.jpg',
+
+
+        // التفاصيل كاملة 
+        '- تصميم من الألومنيوم والزجاج مع دعم قلم S-Pen\n- شاشة Dynamic AMOLED 2X بحجم 6.8 إنش بدقة QHD+ (1440×3120)\n- معدل تحديث 120Hz مع سطوع عالي\n- معالج Snapdragon 8 Gen 3 للأداء القوي\n'
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('51',
+          // اسم المنتج في السلة 
+          'Samsung Galaxy S24 Ultra'
+
+
+          
+          // سعر المنتج في السلة
+          ,900,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/Samsung Galaxy S24 Ultra.jpg'
+
+          )">
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+
+
+
+
+
+<article class="card" role="listitem" aria-label="Huawei Mate 50 Pro">
+  <div class="product-img">
+    <img src="img2/mate50pro.png" alt="Huawei Mate 50 Pro">
+  </div>
+
+  <div class="product-title">Huawei Mate 50 Pro</div>
+
+  <div class="product-desc">
+    كاميرا قوية، بطارية ممتازة، تصميم فاخر.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">980$</div></div>
+
+    <div style="text-align:left">
+
+      <!-- زر التفاصيل -->
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Huawei Mate 50 Pro',
+          'img2/mate50pro.png',
+`- كاميرا XMAGE
+- بطارية قوية
+- تصميم منحني`
+        )">
+        التفاصيل
+      </button>
+
+      <!-- زر السلة -->
+      <button class="btn"
+        onclick="addToCartFromIndex(
+          '204',
+          'Huawei Mate 50 Pro',
+          980,
+          'img2/mate50pro.png'
+        )">
+        أضف للسلة
+      </button>
+
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="Xiaomi 13 Pro">
+  <div class="product-img">
+    <img src="img2/xiaomi13pro.png" alt="Xiaomi 13 Pro">
+  </div>
+
+  <div class="product-title">Xiaomi 13 Pro</div>
+
+  <div class="product-desc">
+    كاميرا لايكا، شحن سريع جدًا، أداء ممتاز.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">900$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Xiaomi 13 Pro',
+          'img2/xiaomi13pro.png',
+`- كاميرا لايكا
+- شحن 120W
+- شاشة OLED`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('203','Xiaomi 13 Pro',900,'img2/xiaomi13pro.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="Oppo Find X6 Pro">
+  <div class="product-img">
+    <img src="img2/findX6pro.png" alt="Oppo Find X6 Pro">
+  </div>
+
+  <div class="product-title">Oppo Find X6 Pro</div>
+
+  <div class="product-desc">
+    كاميرا احترافية، شاشة مذهلة، شحن سريع.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">950$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Oppo Find X6 Pro',
+          'img2/findX6pro.png',
+`- كاميرا احترافية
+- شاشة 120Hz
+- شحن 100W`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('205','Oppo Find X6 Pro',950,'img2/findX6pro.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="Realme GT Neo 5">
+  <div class="product-img">
+    <img src="img2/realmeGTneo5.png" alt="Realme GT Neo 5">
+  </div>
+
+  <div class="product-title">Realme GT Neo 5</div>
+
+  <div class="product-desc">
+    شحن خارق، أداء قوي، تصميم شبابي.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">650$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Realme GT Neo 5',
+          'img2/realmeGTneo5.png',
+`- شحن 240W
+- أداء قوي
+- إضاءة RGB`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('206','Realme GT Neo 5',650,'img2/realmeGTneo5.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+<article class="card" role="listitem" aria-label="Vivo X90 Pro">
+  <div class="product-img">
+    <img src="img2/vivoX90pro.png" alt="Vivo X90 Pro">
+  </div>
+
+  <div class="product-title">Vivo X90 Pro</div>
+
+  <div class="product-desc">
+    كاميرا ZEISS، أداء ممتاز، تصميم أنيق.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">880$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Vivo X90 Pro',
+          'img2/vivoX90pro.png',
+`- كاميرا ZEISS
+- أداء ممتاز
+- تصميم فاخر`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('207','Vivo X90 Pro',880,'img2/vivoX90pro.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+<article class="card" role="listitem" aria-label="Google Pixel 8 Pro">
+  <div class="product-img">
+    <img src="img2/pixel8pro.png" alt="Google Pixel 8 Pro">
+  </div>
+
+  <div class="product-title">Google Pixel 8 Pro</div>
+
+  <div class="product-desc">
+    أفضل معالجة صور، ذكاء اصطناعي متقدم، تجربة أندرويد نقية.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">1000$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Google Pixel 8 Pro',
+          'img2/pixel8pro.png',
+`- أفضل معالجة صور
+- ذكاء اصطناعي متطور
+- أندرويد خام`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('208','Google Pixel 8 Pro',1000,'img2/pixel8pro.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="Huawei Pura 80">
+    <div class="product-img">
+      <img src="img2/هواوي بيور.jpg" alt="Huawei Pura 80">
+    </div>
+    <div class="product-title">Huawei Pura 80</div>
+    <div class="product-desc">شاشة OLED 6.6 إنش، كاميرا 50MP، معالج Kirin 9010، بطارية 5170mAh، نظام HarmonyOS 5.1</div>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">800$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'Huawei Pura 80'
+
+          // صورة
+        ,'img2/هواوي بيور.jpg',
+
+
+        // التفاصيل كاملة 
+        '- شاشة OLED بحجم 6.6 إنش بدقة 2760×125 بطارية 5170mAh تدعم شحن سريع 66W ولاسلكي 50W'
+
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('57',
+          // اسم المنتج في السلة 
+          'Huawei Pura 80'
+
+
+          
+          // سعر المنتج في السلة
+          ,800,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/هواوي بيور.jpg'
+
+          )">
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+ 
+</section>
+
+<br><br>
+<section class="products-grid" id="products-container">
+<div class="section-title"><a name="bottom2"></a>
+        <h3 style="margin:0">قسم الابتوبات  </h3>
+        <a href="#" style="color:var(--muted);font-weight:700">عرض الكل →</a>
+      </div><br> <hr> 
+
+
+
+
+
+<article class="card" role="listitem" aria-label="MacBook">
+    <div class="product-img">
+      <img src="img2/لابتوب ماك.png" alt="MacBook">
+    </div>
+    <div class="product-title">MacBook</div>
+    <div class="product-desc">تصميم أنيق، شاشة سوداء، هيكل فضي نحيف، مناسب للعمل والدراسة والترفيه.</div>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">1500$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'MacBook'
+
+          // صورة
+        ,'img2/لابتوب ماك.png',
+
+
+        // التفاصيل كاملة 
+        '- تصميم معدني فضي نحيف وعصري\n- شاشة سوداء كبيرة مناسبة للعرض والعمل\n- لوحة مفاتيح كاملة مع تراكباد واسع\n- مناسب للبرمجة والدراسة والمونتاج\n- يشبه أجهزة MacBook من حيث الشكل والأناقة'
+
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('53',
+          // اسم المنتج في السلة 
+          'MacBook'
+
+
+          
+          // سعر المنتج في السلة
+          ,1500,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/لابتوب ماك.png'
+
+          )">
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+
+
+<article class="card" role="listitem" aria-label="ASUS Zenbook">
+
+  <div class="product-img">
+    <img src="img2/اسس لابتوب.png" alt="ASUS Zenbook">
+  </div>
+
+  <div class="product-title">ASUS Zenbook</div>
+
+  <div class="product-desc">
+    صميم نحيف، شاشة عالية الدقة، لوحة مفاتيح بإضاءة، تراكباد رقمي، مناسب للعمل والإبداع.
+  </div>
+
+  <div class="price-row">
+
+    <div>
+      <div class="price">1300$</div>
+    </div>
+
+    <div style="text-align:left">
+
+      <!-- زر التفاصيل -->
+      <button class="btn secondary"
+        onclick="openDetails(
+          'ASUS Zenbook',
+          'img2/اسس لابتوب.png',
+          `- تصميم أنيق ونحيف بلون داكن
+- شاشة عالية الدقة بإطارات رفيعة
+- لوحة مفاتيح بإضاءة خلفية مريحة
+- تراكباد رقمي متعدد الوظائف
+- مناسب للمصممين والمبرمجين والتنقل السريع`
+        )">
+        التفاصيل
+      </button>
+
+      <!-- زر السلة -->
+      <button class="btn"
+        onclick="addToCartFromIndex(
+          '55',
+          'ASUS Zenbook',
+          1300,
+          'img2/اسس لابتوب.png'
+        )">
+        أضف للسلة
+      </button>
+
+    </div>
+  </div>
+
+</article>
+
+
+<article class="card" role="listitem" aria-label="HP Pavilion 15">
+  <div class="product-img">
+    <img src="img2/hp1.png" alt="HP Pavilion 15">
+  </div>
+
+  <div class="product-title">HP Pavilion 15</div>
+
+  <div class="product-desc">
+    لابتوب عملي، شاشة واسعة، مناسب للطلاب والعمل اليومي.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">850$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'HP Pavilion 15',
+          'img2/hp1.png',
+`- شاشة 15 بوصة واسعة
+- أداء ممتاز للمهام اليومية
+- تصميم أنيق وخفيف`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('102','HP Pavilion 15',850,'img2/hp1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+<article class="card" role="listitem" aria-label="Toshiba Dynabook">
+  <div class="product-img">
+    <img src="img2/toshiba1.png" alt="Toshiba Dynabook">
+  </div>
+
+  <div class="product-title">Toshiba Dynabook</div>
+
+  <div class="product-desc">
+    لابتوب عملي، أداء جيد، مناسب للاستخدام المكتبي.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">700$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Toshiba Dynabook',
+          'img2/toshiba1.png',
+`- أداء جيد
+- شاشة واضحة
+- تصميم عملي`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('110','Toshiba Dynabook',700,'img2/toshiba1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+<article class="card" role="listitem" aria-label="ASUS VivoBook 15">
+  <div class="product-img">
+    <img src="img2/asus2.png" alt="ASUS VivoBook 15">
+  </div>
+
+  <div class="product-title">ASUS VivoBook 15</div>
+
+  <div class="product-desc">
+    شاشة كبيرة، أداء ممتاز، مناسب للطلاب والمستخدمين اليوميين.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">780$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'ASUS VivoBook 15',
+          'img2/asus2.png',
+`- شاشة 15 بوصة
+- أداء ممتاز
+- تصميم عصري`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('109','ASUS VivoBook 15',780,'img2/asus2.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+<article class="card" role="listitem" aria-label="Apple MacBook Air M1">
+  <div class="product-img">
+    <img src="img2/mac1.png" alt="Apple MacBook Air M1">
+  </div>
+
+  <div class="product-title">Apple MacBook Air M1</div>
+
+  <div class="product-desc">
+    أداء خارق، بطارية طويلة، تصميم فائق الخفة.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">1400$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Apple MacBook Air M1',
+          'img2/mac1.png',
+`- معالج M1 القوي
+- بطارية تدوم طويلاً
+- تصميم خفيف`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('108','Apple MacBook Air M1',1400,'img2/mac1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+<article class="card" role="listitem" aria-label="Huawei MateBook D15">
+  <div class="product-img">
+    <img src="img2/huawei1.png" alt="Huawei MateBook D15">
+  </div>
+
+  <div class="product-title">Huawei MateBook D15</div>
+
+  <div class="product-desc">
+    شاشة كبيرة، تصميم معدني، أداء ممتاز مقابل السعر.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">820$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Huawei MateBook D15',
+          'img2/huawei1.png',
+`- شاشة 15 بوصة
+- تصميم معدني أنيق
+- أداء ممتاز`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('107','Huawei MateBook D15',820,'img2/huawei1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+<article class="card" role="listitem" aria-label="Samsung Galaxy Book">
+  <div class="product-img">
+    <img src="img2/samsung1.png" alt="Samsung Galaxy Book">
+  </div>
+
+  <div class="product-title">Samsung Galaxy Book</div>
+
+  <div class="product-desc">
+    شاشة رائعة، بطارية قوية، تكامل ممتاز مع أجهزة سامسونج.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">1200$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Samsung Galaxy Book',
+          'img2/samsung1.png',
+`- شاشة مذهلة
+- بطارية قوية
+- أداء ممتاز`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('106','Samsung Galaxy Book',1200,'img2/samsung1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+<article class="card" role="listitem" aria-label="ASUS Zenbook">
+
+  <div class="product-img">
+    <img src="img2/اسس لابتوب.png" alt="ASUS Zenbook">
+  </div>
+
+  <div class="product-title">ASUS Zenbook</div>
+
+  <div class="product-desc">
+    صميم نحيف، شاشة عالية الدقة، لوحة مفاتيح بإضاءة، تراكباد رقمي، مناسب للعمل والإبداع.
+  </div>
+
+  <div class="price-row">
+
+    <div>
+      <div class="price">1300$</div>
+    </div>
+
+    <div style="text-align:left">
+
+      <!-- زر التفاصيل -->
+      <button class="btn secondary"
+        onclick="openDetails(
+          'ASUS Zenbook',
+          'img2/اسس لابتوب.png',
+          `- تصميم أنيق ونحيف بلون داكن
+- شاشة عالية الدقة بإطارات رفيعة
+- لوحة مفاتيح بإضاءة خلفية مريحة
+- تراكباد رقمي متعدد الوظائف
+- مناسب للمصممين والمبرمجين والتنقل السريع`
+        )">
+        التفاصيل
+      </button>
+
+      <!-- زر السلة -->
+      <button class="btn"
+        onclick="addToCartFromIndex(
+          '55',
+          'ASUS Zenbook',
+          1300,
+          'img2/اسس لابتوب.png'
+        )">
+        أضف للسلة
+      </button>
+
+    </div>
+  </div>
+
+</article>
+
+
+
+<article class="card" role="listitem" aria-label="MSI Modern 14">
+  <div class="product-img">
+    <img src="img2/msi1.png" alt="MSI Modern 14">
+  </div>
+
+  <div class="product-title">MSI Modern 14</div>
+
+  <div class="product-desc">
+    لابتوب أنيق، أداء ممتاز، مناسب للمصممين والمبدعين.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">950$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'MSI Modern 14',
+          'img2/msi1.png',
+`- تصميم أنيق
+- أداء قوي
+- شاشة مريحة للعين`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('105','MSI Modern 14',950,'img2/msi1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+<article class="card" role="listitem" aria-label="Acer Swift 3">
+  <div class="product-img">
+    <img src="img2/acer1.png" alt="Acer Swift 3">
+  </div>
+
+  <div class="product-title">Acer Swift 3</div>
+
+  <div class="product-desc">
+    خفيف جدًا، بطارية قوية، مناسب للتنقل والعمل الخارجي.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">780$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Acer Swift 3',
+          'img2/acer1.png',
+`- وزن خفيف للغاية
+- بطارية تدوم طوال اليوم
+- شاشة واضحة`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('104','Acer Swift 3',780,'img2/acer1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+<article class="card" role="listitem" aria-label="Dell Inspiron 14">
+  <div class="product-img">
+    <img src="img2/dell1.png" alt="Dell Inspiron 14">
+  </div>
+
+  <div class="product-title">Dell Inspiron 14</div>
+
+  <div class="product-desc">
+    أداء ثابت، شاشة واضحة، مناسب للعمل المكتبي والدراسة.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">900$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Dell Inspiron 14',
+          'img2/dell1.png',
+`- شاشة 14 بوصة عالية الدقة
+- بطارية ممتازة
+- تصميم عملي`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('103','Dell Inspiron 14',900,'img2/dell1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+<article class="card" role="listitem" aria-label="Huawei MateBook D15">
+  <div class="product-img">
+    <img src="img2/huawei1.png" alt="Huawei MateBook D15">
+  </div>
+
+  <div class="product-title">Huawei MateBook D15</div>
+
+  <div class="product-desc">
+    شاشة كبيرة، تصميم معدني، أداء ممتاز مقابل السعر.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">820$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'Huawei MateBook D15',
+          'img2/huawei1.png',
+`- شاشة 15 بوصة
+- تصميم معدني أنيق
+- أداء ممتاز`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('107','Huawei MateBook D15',820,'img2/huawei1.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+<article class="card" role="listitem" aria-label="ASUS Zenbook">
+    <div class="product-img">
+      <img src="img2/اسس لابتوب.png" alt="ASUS Zenbook">
+    </div>
+    <div class="product-title">ASUS Zenbook</div>
+    <div class="product-desc">صميم نحيف، شاشة عالية الدقة، لوحة مفاتيح بإضاءة، تراكباد رقمي، مناسب للعمل والإبداع.</div>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">1300$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'ASUS Zenbook'
+
+          // صورة
+        ,'img2/اسس لابتوب.png',
+
+
+        // التفاصيل كاملة 
+        '- تصميم أنيق ونحيف بلون داكن\n- شاشة عالية الدقة بإطارات رفيعة\n- لوحة مفاتيح بإضاءة خلفية مريحة\n- تراكباد رقمي متعدد الوظائف\n- مناسب للمصممين والمبرمجين والتنقل السريع'
+
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('55',
+          // اسم المنتج في السلة 
+          'ASUS Zenbook'
+
+
+          
+          // سعر المنتج في السلة
+          ,1300,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/اسس لابتوب.png'
+
+          )">
+
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+
+<article class="card" role="listitem" aria-label="MAI LAP (AI)">
+    <div class="product-img">
+      <img src="img2/msi lap.jpg" alt="MAI LAP (AI)">
+    </div>
+    <div class="product-title">MAI LAP (AI)</div>
+    <div class="product-desc">تصميم عصري، شاشة تعرض واجهة AI، هيكل أبيض أنيق، مناسب للتقنيات الحديثة والذكاء الاصطناعي.</div>
+
+    <div class="price-row"> 
+      <div>
+        <div class="price">1250$</div>
+        
+      </div>
+      <div style="text-align:left">
+        
+        <button class="btn secondary" onclick="openDetails(
+          // اسم  المنتج 
+          'MAI LAP (AI)'
+
+          // صورة
+        ,'img2/msi lap.jpg',
+
+
+        // التفاصيل كاملة 
+        '- تصميم أبيض أنيق ومميز\n- شاشة تعرض واجهة AI رقمية جذابة\n- لوحة مفاتيح كاملة مع تراكباد مريح\n- مناسب لتطبيقات الذكاء الاصطناعي والتقنيات الحديثة\n- مثالي للمبرمجين والمبدعين في مجال التقنية'
+
+        )">
+
+          التفاصيل
+        </button>
+
+        <!-- الان زر السلة -->
+        <button class="btn" 
+          onclick="addToCartFromIndex('54',
+          // اسم المنتج في السلة 
+          'MAI LAP (AI)'
+
+
+          
+          // سعر المنتج في السلة
+          ,1250,
+
+          
+          //  صورة المنتج في السلة 
+          'img2/msi lap.jpg'
+
+          )">
+          أضف للسلة
+        </button>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+
+
+
+
+<section class="products-grid" id="products-container">
+<div class="section-title"><a name="bottom3"></a>
+        <h3 style="margin:0"> اكسسوارات</h3>
+        <a href="index.html#bottom3" style="color:var(--muted);font-weight:700">عرض الكل →</a>
+      </div><br> <hr>
+
+
+
+
+
+
+
+         <article class="card" role="listitem" aria-label="سماعة بلوتوث">
+  <div class="product-img">
+    <img src="img2/earbuds.png" alt="سماعة بلوتوث">
+  </div>
+
+  <div class="product-title">سماعة بلوتوث</div>
+
+  <div class="product-desc">
+    صوت نقي، بطارية طويلة، تصميم مريح.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">25$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'سماعة بلوتوث',
+          'img2/earbuds.png',
+`- صوت عالي الجودة
+- بطارية تدوم طويلاً
+- تصميم مريح للأذن`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('301','سماعة بلوتوث',25,'img2/earbuds.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="كفر حماية شفاف">
+  <div class="product-img">
+    <img src="img2/case_clear.png" alt="كفر حماية شفاف">
+  </div>
+
+  <div class="product-title">كفر حماية شفاف</div>
+
+  <div class="product-desc">
+    حماية ممتازة مع الحفاظ على شكل الجهاز.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">10$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'كفر حماية شفاف',
+          'img2/case_clear.png',
+`- خامة قوية
+- حماية من الصدمات
+- شفاف بالكامل`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('302','كفر حماية شفاف',10,'img2/case_clear.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="كفر سيليكون أسود">
+  <div class="product-img">
+    <img src="img2/case_black.png" alt="كفر سيليكون أسود">
+  </div>
+
+  <div class="product-title">كفر سيليكون أسود</div>
+
+  <div class="product-desc">
+    ملمس ناعم، حماية ممتازة، تصميم أنيق.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">12$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'كفر سيليكون أسود',
+          'img2/case_black.png',
+`- سيليكون ناعم
+- حماية من الخدوش
+- تصميم أنيق`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('303','كفر سيليكون أسود',12,'img2/case_black.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+
+
+
+
+<article class="card" role="listitem" aria-label="رأس شاحن سريع 30W">
+  <div class="product-img">
+    <img src="img2/charger30w.png" alt="رأس شاحن سريع 30W">
+  </div>
+
+  <div class="product-title">رأس شاحن سريع 30W</div>
+
+  <div class="product-desc">
+    شحن سريع وآمن لجميع الأجهزة.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">18$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'رأس شاحن سريع 30W',
+          'img2/charger30w.png',
+`- قدرة 30W
+- حماية من الحرارة
+- متوافق مع أغلب الأجهزة`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('304','رأس شاحن سريع 30W',18,'img2/charger30w.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+
+
+<article class="card" role="listitem" aria-label="كابل شحن Type‑C">
+  <div class="product-img">
+    <img src="img2/typec_cable.png" alt="كابل شحن Type‑C">
+  </div>
+
+  <div class="product-title">كابل شحن Type‑C</div>
+
+  <div class="product-desc">
+    سرعة نقل عالية وجودة ممتازة.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">8$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'كابل شحن Type‑C',
+          'img2/typec_cable.png',
+`- سرعة نقل عالية
+- خامة قوية
+- متوافق مع جميع أجهزة Type‑C`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('305','كابل شحن Type‑C',8,'img2/typec_cable.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+<article class="card" role="listitem" aria-label="لاصقة حماية شاشة">
+  <div class="product-img">
+    <img src="img2/screen_protector.png" alt="لاصقة حماية شاشة">
+  </div>
+
+  <div class="product-title">لاصقة حماية شاشة</div>
+
+  <div class="product-desc">
+    حماية من الخدوش والصدمات.
+  </div>
+
+  <div class="price-row">
+    <div><div class="price">5$</div></div>
+
+    <div style="text-align:left">
+      <button class="btn secondary"
+        onclick="openDetails(
+          'لاصقة حماية شاشة',
+          'img2/screen_protector.png',
+`- حماية من الخدوش
+- مقاومة للصدمات
+- وضوح عالي`
+        )">
+        التفاصيل
+      </button>
+
+      <button class="btn"
+        onclick="addToCartFromIndex('306','لاصقة حماية شاشة',5,'img2/screen_protector.png')">
+        أضف للسلة
+      </button>
+    </div>
+  </div>
+</article>
+
+
+    </section>
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="foot-grid container" style="gap:12px;align-items:center;flex-wrap:wrap;">
+        <div>
+          <strong style="font-size:16px;color:var(--primary)">Modren-Store</strong>
+          <p style="margin-top:8px;color:var(--muted)">حقوق النشر 2025 — متجر إلكترونيات وتقنية</p>
+        </div>
+      </div>
+    </footer>
+<!-- نافذة التفاصيل -->
+<div class="modal" id="detailsModal" onclick="closeDetails()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <span class="close-btn" onclick="closeDetails()">✕</span>
+    <img id="detailsImg" src="" alt="تفاصيل المنتج" class="details-img">
+    <h2 id="detailsTitle"></h2>
+    <p id="detailsDesc"></p>
+  </div>
+</div>
+  </main>
+<a name="bottom3"></a>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+
+    /* ===============================
+       بيانات السلة
+    =============================== */
+
+    const CART_KEY = "mh_cart_v1";
+    const LS_PRODUCTS = "mh_products_v1";
+
+    function loadCart(){
+      return JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+    }
+
+    function saveCart(c){
+      localStorage.setItem(CART_KEY, JSON.stringify(c));
+    }
+
+function addToCartFromIndex(id, title, price, image){
+  let cart = loadCart();
+
+  let item = cart.find(x => x.id === id);
+  if(item){
+    item.qty++;
+  } else {
+    cart.push({
+      id, title, price, image, qty: 1
+    });
+  }
+
+  saveCart(cart);
+
+  updateCartBadge();   // ✅ تحديث رقم السلة
+  showToast("تمت إضافة المنتج إلى السلة ✅"); // ✅ رسالة تفاعلية
+}
+
+
+
+
+  
+    /* ===============================
+       القائمة الجانبية
+    =============================== */
+    const sidebar = document.getElementById('sidebar');
+    function openSidebar() { sidebar.classList.add('active'); }
+    function closeSidebar() { sidebar.classList.remove('active'); }
+
+
+    /* ===============================
+       تحميل المنتجات من الأدمن مع إصلاح المشكلة
+    =============================== */
+    function loadProducts(){
+      const raw = localStorage.getItem(LS_PRODUCTS);
+      if(!raw){
+        localStorage.setItem(LS_PRODUCTS, JSON.stringify([]));
+        return [];
+      }
+      return JSON.parse(raw);
+    }
+
+    function renderProducts(){
+      const cont = document.getElementById('products-grid');
+      const products = loadProducts();
+      cont.innerHTML = '';
+
+      if(products.length === 0){
+        cont.innerHTML = '<p style="text-align:center;color:gray">لا توجد منتجات حالياً</p>';
+        return;
+      }
+
+      products.forEach(p=>{
+        const card = document.createElement('article');
+        card.className = 'card';
+
+        card.innerHTML = `
+          <div class="product-img">
+            <img src="${p.image || 'https://via.placeholder.com/400x300?text=Product'}" alt="${p.title}">
+          </div>
+
+          <div class="product-title">${p.title}</div>
+          <div class="product-desc">${p.desc}</div>
+
+          <div class="price-row">
+  <div class="price">$${p.price}</div>
+
+  <div class="hatem-buttons">
+    
+
+    <button class="btn secondary"
+      onclick="openDetails('${p.title}','${p.image || ''}','${p.desc}')">
+      التفاصيل
+    </button>
+
+    <button class="btn"
+      onclick="addToCartFromIndex('${p.id}', '${p.title}', ${p.price}, '${p.image || ''}')">
+      أضف للسلة
+    </button>
+  </div>
+</div>
+        `;
+        cont.appendChild(card);
+      });
+    }
+
+    // document.addEventListener('DOMContentLoaded', renderProducts);
+   document.addEventListener('DOMContentLoaded', () => {
+  renderProducts();
+  updateCartBadge(); // ✅ تحديث الرقم عند فتح الصفحة
+});
+
+
+function showToast(msg, position = "bottom") {
+  const toast = document.getElementById("toast");
+  toast.textContent = msg;
+
+  // إزالة أي وضع سابق
+  toast.classList.remove("top");
+
+  // إذا اختار المستخدم أعلى الصفحة
+  if (position === "top") {
+    toast.classList.add("top");
+  }
+
+  toast.classList.add("show");
+
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 2000);
+}
+
+    
+
+
+function updateCartBadge(){
+  const cart = loadCart();
+  const count = cart.reduce((sum, item) => sum + item.qty, 0);
+  document.querySelector(".badge").textContent = count;
+}
+  </script>
+<script>
+function openDetails(title, img, desc) {
+  document.getElementById('detailsTitle').innerText = title;
+  document.getElementById('detailsImg').src = img;
+  document.getElementById('detailsDesc').innerText = desc;
+  document.getElementById('detailsModal').classList.add('show');
+}
+
+function closeDetails() {
+  document.getElementById('detailsModal').classList.remove('show');
+}
+</script>
+
+<script>
+  // setInterval(() => location.reload(), 10000);
+</script>
+</body>
+</html>
